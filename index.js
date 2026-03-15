@@ -8,7 +8,7 @@ const citytemp=document.getElementById("city-temp")
 
 async function getdata(cityname){
     const promise=await fetch(
-        `http://api.weatherapi.com/v1/current.json?key=4988bd5f95db4b17824135212261503&q=${cityname}&aqi=yes`
+        `https://api.weatherapi.com/v1/current.json?key=4988bd5f95db4b17824135212261503&q=${cityname}&aqi=yes`
     )
         return await promise.json()
 }

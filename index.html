@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Weather App</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gradient-to-br from-blue-500 via-indigo-500 to-purple-600 flex justify-center items-center min-h-screen">
+
+<div class="backdrop-blur-lg bg-white/20 border border-white/30 p-10 rounded-2xl shadow-2xl w-[90%] max-w-md text-center text-white">
+
+<h1 class="text-3xl font-bold mb-6 tracking-wide">🌤 Weather App</h1>
+
+<input 
+id="inpu"
+type="text"
+placeholder="Enter city name"
+class="border border-white/40 bg-white/20 text-white placeholder-gray-200 p-3 w-full rounded-lg mb-4 outline-none focus:ring-2 focus:ring-white"
+/>
+
+<button 
+id="btn"
+class="bg-white text-black font-semibold px-4 py-3 rounded-lg w-full hover:bg-gray-200 transition duration-300"
+>
+Search Weather
+</button>
+
+<div class="mt-8 space-y-3">
+
+<h2 id="city-name" class="text-2xl font-semibold"></h2>
+
+<p id="city-time" class="text-lg opacity-90"></p>
+
+<p id="city-temp" class="text-4xl font-bold"></p>
+
+</div>
+
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
